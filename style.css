@@ -1,19 +1,19 @@
 /* COLORS */
 
 :root {
-    --indigo: #2b5c9e;        /* main blue */
-    --indigo-dark: #1f4478;
-    --indigo-light: #e8f0fa;
-    --coral: #8e2c48;         /* wine accent */
-    --coral-dark: #7a2340;
-    --coral-light: #f8e9ee;
-    --mint-dark: #0b6447;
-    --mint-light: #e6f7f1;
-    --ink: #172033;
+    --indigo: #2b49be;        /* main blue */
+    --indigo-dark: #1d36a8;
+    --indigo-light: #ebefff;
+    --coral: #ec4899;
+    --coral-dark: #9d1a5c;
+    --coral-light: #fde7f2;
+    --mint-dark: #5b33b6;
+    --mint-light: #efe9fe;
+    --ink: #141b33;
     --muted: #4a5568;
-    --border: #e3e8f0;
-    --background: #f8fafd;
-    --outline: #c9d6ea;
+    --border: #e4e8f5;
+    --background: #f8faff;
+    --outline: #cdd6fb;
 }
 
 *{
@@ -166,6 +166,34 @@ img{
 .pill-coral{
     background: var(--coral-light);
     color: var(--coral-dark);
+}
+
+/* FOCUS TAGS */
+.focus-tags{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--indigo-dark);
+}
+
+/*SMALL BLUE DOT */
+.focus-tags li + li::before{
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--indigo);
+    margin-right: 12px;
+    vertical-align: middle;
 }
 
 /* INTRO */
@@ -650,4 +678,10 @@ img{
 
 .project-links a:hover {
     text-decoration: underline;
+}
+
+.figure-sd{
+    display: block;
+    max-width: 600px;
+    margin: 0 auto;
 }
