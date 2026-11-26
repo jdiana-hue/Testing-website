@@ -28,4 +28,12 @@ if (navToggle && navLinks){
         navToggle.setAttribute("aria-expanded", isOpen);
         navToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
     });
+}   
+
+const header = document.querySelector(".site-header");
+
+if(header){
+    window.addEventListener("scroll", () => {
+        header.classList.toggle("scrolled", window.scrollY > 10);
+    });
 }
