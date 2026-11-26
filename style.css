@@ -697,26 +697,11 @@ img{
     gap: 6px;
 }
 
-.tag-list li {
-    padding: 4px 10px;
-    border-radius: 8px;
-    background: #f1f3f7;
-    color: var(--muted);
-    font-size: 13px;
-    font-weight: 500;
-}
-
 /* Links at the bottom of each card */
 .project-links {
     display: flex;
     gap: 18px;
     padding-top: 4px;
-}
-
-.project-links a {
-    font-size: 15px;
-    font-weight: 600;
-    text-decoration: none;
 }
 
 .project-links a:hover {
@@ -747,4 +732,102 @@ img{
     width: 24px;
     height: 2px;
     background: var(--coral);
+}
+
+/* ````` PROJECT CARDS ``````*/
+.project-card{
+    position: relative;
+}
+
+.stretched-link::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+/* `````` LABELING OF CARDS `````` */
+.project-label{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--indigo);
+}
+
+.project-num{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.project-num::after{
+    content: "";
+    width: 16px;
+    height: 2px;
+    background: var(--coral);
+}
+
+/* `````` TAGS ON CARDS `````` */
+.tag-list li{
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.tag-list::before{
+    content: ".'";
+    margin-right: 6px;
+}
+
+/* `````` READ MORE LINK `````` */
+.project-links a{
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--indigo);
+}
+
+/* Number + title on one line */
+.project-title {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.project-title .project-num {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--indigo);
+    flex-shrink: 0;           /* keeps the number from squishing */
+}
+
+/* Category label on the image area */
+.project-thumb {
+    position: relative;
+}
+
+.thumb-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    background: white;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--indigo-dark);
 }
