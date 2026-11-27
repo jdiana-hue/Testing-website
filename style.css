@@ -15,7 +15,8 @@
     --background: #f8faff;
     --outline: #cdd6fb;
     --font-sans: "IBM Plex Sans", system-ui, sans-serif;
-    --font-mono: "IBM Plex Mono", ui-monospace, monospace; 
+    --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+    --tag: #a043a0;
 }
 
 *{
@@ -667,7 +668,7 @@ img{
     padding: 24px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 8px;
     flex-grow: 1;                /* fills the card so links line up at the bottom */
 }
 
@@ -780,9 +781,9 @@ img{
     color: var(--muted);
 }
 
-.tag-list::before{
-    content: ".'";
-    margin-right: 6px;
+.tag-list li:not(:last-child)::after{
+    content: "\00B7";
+    margin: 0 6px;
 }
 
 /* `````` READ MORE LINK `````` */
@@ -812,7 +813,7 @@ img{
     flex-shrink: 0;           /* keeps the number from squishing */
 }
 
-/* Category label on the image area */
+/* category label on the image area */
 .project-thumb {
     position: relative;
 }
@@ -830,4 +831,77 @@ img{
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--indigo-dark);
+}
+
+/* category label coloring */
+[data-category="industry"] .thumb-tag{
+    color: var(--coral-dark);
+}
+
+[data-category="class"] .thumb-tag{
+    color: var(--mint-dark);
+}
+
+/* ``````CARD FOOTER BRAND`````` */
+.project-footer{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 14px 24px;
+    background: var(--background);
+    border-top: 1px solid var(--border);
+}
+
+.project-footer .read-more{
+    align-self: flex-end;
+    margin-top: 0;
+    padding-top: 0;
+    white-space: nowrap;
+}
+
+/* small tags */
+.project-footer .tag-list{
+    border-top: none;
+    padding-top: 0;
+    column-gap: 0;
+    row-gap: 2px;
+}
+
+.project-footer .tag-list li{
+    font-size: 10px;
+    color: var(--tag);
+}
+
+/* read more smaller and underline */
+.project-footer a{
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.project-footer a:hover{
+    columns: var(--indigo-dark);
+}
+
+/* arrow slides */
+.project-card:hover .project-footer a{
+    translate: 4px 0;
+}
+
+/* darker summary */
+.project-body p{
+    color: var(--ink);
+}
+
+/* meta styling */
+.project-meta{
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: -4px;
 }
