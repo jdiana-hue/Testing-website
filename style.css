@@ -905,3 +905,119 @@ img{
     color: var(--muted);
     margin: -4px;
 }
+
+/* `````` CONTACT PAGE `````` */
+.contact-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 72px;
+    padding-bottom: 96px;
+}
+
+.contact-page h1 {
+    font-size: 52px;
+    letter-spacing: -0.02em;
+}
+
+/* Small mono label above a page heading */
+.page-label {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--indigo);
+}
+
+/* Contact cards */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.contact-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 22px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    color: var(--ink);
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(20, 27, 51, 0.08);
+    border-color: var(--outline);
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.contact-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.contact-value {
+    font-size: 16px;
+    font-weight: 600;
+    overflow-wrap: anywhere;     /* long email addresses wrap instead of overflowing */
+}
+
+.contact-arrow {
+    font-size: 18px;
+    color: var(--indigo);
+    flex-shrink: 0;
+}
+
+/* Resume card: solid cobalt */
+.contact-card-primary {
+    background: var(--indigo);
+    border-color: var(--indigo);
+    color: white;
+}
+
+.contact-card-primary .contact-label {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.contact-card-primary .contact-arrow {
+    color: white;
+}
+
+.contact-card-primary:hover {
+    border-color: var(--indigo-dark);
+    background: var(--indigo-dark);
+}
+
+@media (max-width: 700px) {
+    .contact-page h1 {
+        font-size: 36px;
+    }
+}
+
+/* Contact cards: always 2 across (1 on phones) */
+.contact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 700px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}

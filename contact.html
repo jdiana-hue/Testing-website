@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Jennifer Gonzales-Pasion</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- nav -->
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main">
+        <a href="index.html" class="logo">Jennifer Gonzales-Pasion<span>.</span></a>
+
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html" class="active" aria-current="page">Contact</a>
+          <a href="files/J_GonzalesPasion_Resume_Sept2026.pdf" target="_blank" rel="noopener" class="nav-resume">Resume ↗</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container contact-page">
+      <h1>Let's Connect</h1>
+
+      <div class="contact-grid">
+
+        <a class="contact-card" href="mailto::jgpasion11@gmail.com">
+          <span class="contact-text">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">jgpasion11@gmail.com</span>
+          </span>
+          <span class="contact-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="contact-card" href="https://www.linkedin.com/in/jennifer-gonzales-pasion" target="_blank" rel="noopener">
+          <span class="contact-text">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/jennifer-gonzales-pasion</span>
+          </span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="contact-card" href="https://github.com/jdiana-hue" target="_blank" rel="noopener">
+          <span class="contact-text">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/jdiana-hue</span>
+          </span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="contact-card contact-card-primary" href="files/J_GonzalesPasion_Resume_Sept2026.pdf" target="_blank" rel="noopener">
+          <span class="contact-text">
+            <span class="contact-label">Resume</span>
+            <span class="contact-value">View PDF</span>
+          </span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Jennifer Gonzales-Pasion</span>
+        <span>Built with HTML, CSS &amp; JavaScript &middot; Hosted on GitHub Pages</span>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
