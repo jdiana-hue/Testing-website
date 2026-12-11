@@ -663,6 +663,11 @@ img{
     color: var(--mint-dark);
 }
 
+[data-category="industry"] .project-thumb {
+    background: var(--coral-light);
+    color: var(--coral-dark);
+}
+
 /* Text area of each card */
 .project-body {
     padding: 24px;
