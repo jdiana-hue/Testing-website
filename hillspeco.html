@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Senior Design | Jennifer</title>
+  <title>Fill-level Inspection Validation | Jennifer Gonzales-Pasion</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,10 +26,9 @@
 
       <div class="nav-links">
         <a href="index.html">Home</a>
-        
         <a href="projects.html" class="active">Projects</a>
         <a href="contact.html">Contact</a>
-        <a href="files/jennifer-resume.pdf" target="_blank" rel="noopener" class="nav-resume">Resume ↗</a>
+        <a href="files/J_GonzalesPasion_Resume_Sept2026.pdf" target="_blank" rel="noopener" class="nav-resume">Resume ↗</a>
       </div>
     </nav>
   </header>
@@ -38,37 +37,76 @@
 
     <a href="projects.html" class="back-link">← Back to projects</a>
 
-    <!-- project header -->
     <header class="project-header">
-      <span class="pill pill-mint">Class project</span>
-      <h1>PECO Fill-level Inspection Validation (Hill's Pet Nutrition)</h1>
+      <span class="project-kicker kicker-industry">Industry</span>
+      <h1>Fill-level inspection validation</h1>
+      <dl class="project-facts">
+        <div><dt>Where</dt><dd>Hill's Pet Nutrition</dd></div>
+        <div><dt>When</dt><dd>2025</dd></div>
+        <div><dt>Role</dt><dd>Quality Engineer</dd></div>
+        <div><dt>Status</dt><dd>Complete</dd></div>
+      </dl>
     </header>
 
-    <!-- main figure -->
     <figure class="project-figure">
-      <div class="figure-placeholder">[Main figure]</div>
-      <figcaption>[Caption: what this figure shows.]</figcaption>
+      <img src="images/fill-level.gif" alt="Illustration of containers passing a fill-level sensor, with an underfilled container flagged and rejected">
+      <figcaption>Illustration of fill-level inspection. A container below the target fill level is flagged and rejected.</figcaption>
     </figure>
 
-    <!-- description -->
     <article class="project-content">
-      <p><strong>Introduction.</strong> Canned pet food must be filled to a specified level, both because consumers are paying for a stated quantity and because fill level determines the nutrition an animal actually receives. Hill's Pet Nutrition uses PECO inspection systems, which send a beam through the sealed metal can to confirm fill level before final packaging. Those systems had begun producing an increasing number of false negatives, passing cans that should have been rejected, so a validation was scheduled both as routine assessment and to establish whether the systems remained fit for use. I led that validation as the responsible quality engineer.</p>
 
-      <p><strong>Methods.</strong> I authored the validation protocol and defined the sampling plan: three different diets, with over 100 cans tested per diet, so that the result covered product variation rather than a single formulation. Testing ran on production-equivalent equipment, so that the conditions matched what the line actually operates under. Execution required coordinating with plant managers to schedule the specific cans and to run the test without interrupting production, and I was present throughout to confirm that each step was performed and documented as written. The record was built in SAP and Kneat.</p>
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">01</span>Introduction</h2>
+        <p>Canned pet food must be filled to a specified level, both because consumers pay for a stated quantity and because fill level determines the nutrition an animal actually receives. Hill's Pet Nutrition uses PECO inspection systems, which send a beam through each sealed metal can to confirm its fill level before final packaging.</p>
+        <p>A validation was scheduled as part of routine assessment, to confirm that the systems remained fit for use. I led that validation as the responsible quality engineer.</p>
+      </section>
 
-      <p><strong>Results.</strong>  Across all three diets the systems performed as required, and the validation was completed with no deviations. I compiled the data into the final cGMP validation report, which documented the systems as suitable for continued production use.</p>
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">02</span>Methods</h2>
+        <p>I authored the validation protocol and defined the sampling plan: three diets, with more than 100 cans tested per diet, so the result covered product variation rather than a single formulation. Testing ran on production-equivalent equipment, so conditions matched what the line actually operates under.</p>
+        <p>I coordinated with plant managers to schedule the test cans and run the test without interrupting production. I was present throughout execution to confirm that each step was performed and documented as written, and I built the validation record in SAP and Kneat.</p>
+      </section>
 
-      <p><strong>Discussion.</strong> Passing wasn't really the point, and the record behind it was what mattered, because a system is only validated when the documentation can show someone who wasn't there that it got challenged properly and held up. Building that record in SAP and Kneat taught me that validation is as much a documentation job as a testing one, and I hold computational work to the same standard when I report where a model works and where it doesn't.</p>
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">03</span>Results</h2>
+        <p>The systems performed as required across all three diets, and the validation was completed with no deviations. I compiled the data into the final cGMP validation report, which documented the systems as suitable for continued production use.</p>
+      </section>
+
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">04</span>Discussion</h2>
+        <p>Passing the test was only part of the result. The record behind it is what matters, because a system is only validated when its documentation shows someone who was not there that it was properly challenged and held up.</p>
+        <p>Building that record in SAP and Kneat showed me that validation is as much a documentation job as a testing one. I hold my computational work to the same standard when I report where a model works and where it does not.</p>
+      </section>
+
+      <section class="contrib-card">
+        <h2>My contributions</h2>
+        <ul>
+          <li>Led the validation as the responsible quality engineer</li>
+          <li>Authored the validation protocol and defined the sampling plan</li>
+          <li>Coordinated test scheduling with plant managers around live production</li>
+          <li>Oversaw execution to confirm every step followed the protocol</li>
+          <li>Built the validation record in SAP and Kneat, and wrote the final cGMP report</li>
+        </ul>
+      </section>
+
     </article>
 
-    <a href="projects.html" class="back-link">← Back to projects</a>
+    <div class="project-end">
+      <ul class="tag-list">
+        <li>Validation</li>
+        <li>cGMP</li>
+        <li>SAP</li>
+        <li>Kneat</li>
+      </ul>
+      <a href="seniordesign.html" class="read-more">Next project →</a>
+    </div>
 
   </main>
 
   <!-- footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© <span id="year"></span> Jennifer</span>
+      <span>© <span id="year"></span> Jennifer Gonzales-Pasion</span>
       <span>Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</span>
     </div>
   </footer>

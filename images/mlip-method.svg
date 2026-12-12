@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1054 340" role="img" aria-label="Benchmarking workflow: ab initio reference trajectories of 22 solid–water interfaces, the eSEN model, comparison of forces, energies and water structure, and errors resolved by element and region" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <style>
+      .num   { font-family: 'IBM Plex Mono', 'DejaVu Sans Mono', monospace; font-size: 15px; font-weight: 600; letter-spacing: 1.5px; fill: #2b49be; }
+      .title { font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; font-size: 21px; font-weight: 700; fill: #141b33; }
+      .body  { font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; font-size: 15px; fill: #4a5568; }
+      .tag   { font-family: 'IBM Plex Mono', 'DejaVu Sans Mono', monospace; font-size: 12px; font-weight: 600; letter-spacing: 1.2px; fill: #a043a0; }
+      .lab   { font-family: 'IBM Plex Mono', 'DejaVu Sans Mono', monospace; font-size: 11px; font-weight: 600; letter-spacing: 1px; }
+    </style>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ec4899"/>
+    </marker>
+  </defs>
+
+  <!-- ===== cards ===== -->
+  <g stroke="#e4e8f5" stroke-width="2">
+    <rect x="16"  y="16" width="224" height="308" rx="18" fill="#ffffff"/>
+    <rect x="282" y="16" width="224" height="308" rx="18" fill="#ffffff"/>
+    <rect x="548" y="16" width="224" height="308" rx="18" fill="#ffffff"/>
+    <rect x="814" y="16" width="224" height="308" rx="18" fill="#ffffff"/>
+  </g>
+  <!-- icon panels -->
+  <g>
+    <path d="M 17 34 a 17 17 0 0 1 17 -17 h 188 a 17 17 0 0 1 17 17 v 116 h -222 z" fill="#ebefff"/>
+    <path d="M 283 34 a 17 17 0 0 1 17 -17 h 188 a 17 17 0 0 1 17 17 v 116 h -222 z" fill="#ebefff"/>
+    <path d="M 549 34 a 17 17 0 0 1 17 -17 h 188 a 17 17 0 0 1 17 17 v 116 h -222 z" fill="#ebefff"/>
+    <path d="M 815 34 a 17 17 0 0 1 17 -17 h 188 a 17 17 0 0 1 17 17 v 116 h -222 z" fill="#ebefff"/>
+  </g>
+
+  <!-- ===== arrows between cards ===== -->
+  <g stroke="#ec4899" stroke-width="3" fill="none" stroke-linecap="round" marker-end="url(#ar)">
+    <line x1="246" y1="84" x2="274" y2="84"/>
+    <line x1="512" y1="84" x2="540" y2="84"/>
+    <line x1="778" y1="84" x2="806" y2="84"/>
+  </g>
+
+  <!-- ===== 01 reference: solid slab + water ===== -->
+  <g>
+    <!-- water molecules -->
+    <g>
+      <circle cx="78" cy="48" r="7" fill="#e53935"/><circle cx="69" cy="42" r="3.5" fill="#ffffff" stroke="#b0b8c8"/><circle cx="87" cy="42" r="3.5" fill="#ffffff" stroke="#b0b8c8"/>
+      <circle cx="120" cy="58" r="7" fill="#e53935"/><circle cx="112" cy="52" r="3.5" fill="#ffffff" stroke="#b0b8c8"/><circle cx="129" cy="54" r="3.5" fill="#ffffff" stroke="#b0b8c8"/>
+      <circle cx="162" cy="46" r="7" fill="#e53935"/><circle cx="155" cy="40" r="3.5" fill="#ffffff" stroke="#b0b8c8"/><circle cx="171" cy="42" r="3.5" fill="#ffffff" stroke="#b0b8c8"/>
+      <circle cx="200" cy="62" r="7" fill="#e53935"/><circle cx="192" cy="56" r="3.5" fill="#ffffff" stroke="#b0b8c8"/><circle cx="209" cy="58" r="3.5" fill="#ffffff" stroke="#b0b8c8"/>
+      <circle cx="58" cy="76" r="7" fill="#e53935"/><circle cx="50" cy="70" r="3.5" fill="#ffffff" stroke="#b0b8c8"/><circle cx="66" cy="70" r="3.5" fill="#ffffff" stroke="#b0b8c8"/>
+      <circle cx="144" cy="82" r="7" fill="#e53935"/><circle cx="136" cy="76" r="3.5" fill="#ffffff" stroke="#b0b8c8"/><circle cx="153" cy="78" r="3.5" fill="#ffffff" stroke="#b0b8c8"/>
+      <circle cx="98" cy="88" r="7" fill="#e53935"/><circle cx="90" cy="83" r="3.5" fill="#ffffff" stroke="#b0b8c8"/><circle cx="107" cy="84" r="3.5" fill="#ffffff" stroke="#b0b8c8"/>
+      <circle cx="186" cy="92" r="7" fill="#e53935"/><circle cx="178" cy="87" r="3.5" fill="#ffffff" stroke="#b0b8c8"/><circle cx="195" cy="88" r="3.5" fill="#ffffff" stroke="#b0b8c8"/>
+    </g>
+    <!-- slab: alternating cation/anion rows -->
+    <g>
+      <circle cx="48" cy="114" r="10" fill="#8a6a72"/><circle cx="76" cy="114" r="8" fill="#f28c1c"/><circle cx="104" cy="114" r="10" fill="#8a6a72"/><circle cx="132" cy="114" r="8" fill="#f28c1c"/><circle cx="160" cy="114" r="10" fill="#8a6a72"/><circle cx="188" cy="114" r="8" fill="#f28c1c"/><circle cx="214" cy="114" r="10" fill="#8a6a72"/>
+      <circle cx="48" cy="138" r="8" fill="#f28c1c"/><circle cx="76" cy="138" r="10" fill="#8a6a72"/><circle cx="104" cy="138" r="8" fill="#f28c1c"/><circle cx="132" cy="138" r="10" fill="#8a6a72"/><circle cx="160" cy="138" r="8" fill="#f28c1c"/><circle cx="188" cy="138" r="10" fill="#8a6a72"/><circle cx="214" cy="138" r="8" fill="#f28c1c"/>
+    </g>
+  </g>
+  <text class="num" x="40" y="186">01</text><rect x="70" y="180" width="18" height="2.5" fill="#ec4899"/>
+  <text class="title" x="40" y="216">Reference</text>
+  <text class="body" x="40" y="244">Ab initio MD (PBE-D3)</text>
+  <text class="body" x="40" y="266">22 solid–water interfaces</text>
+  <text class="tag" x="40" y="302">ELECTROFACE</text>
+
+  <!-- ===== 02 model: network ===== -->
+  <g stroke="#9fb0ee" stroke-width="2">
+    <line x1="330" y1="52" x2="394" y2="40"/><line x1="330" y1="52" x2="394" y2="84"/><line x1="330" y1="52" x2="394" y2="128"/>
+    <line x1="330" y1="116" x2="394" y2="40"/><line x1="330" y1="116" x2="394" y2="84"/><line x1="330" y1="116" x2="394" y2="128"/>
+    <line x1="394" y1="40" x2="458" y2="62"/><line x1="394" y1="84" x2="458" y2="62"/><line x1="394" y1="128" x2="458" y2="62"/>
+    <line x1="394" y1="40" x2="458" y2="106"/><line x1="394" y1="84" x2="458" y2="106"/><line x1="394" y1="128" x2="458" y2="106"/>
+  </g>
+  <g fill="#2b49be">
+    <circle cx="330" cy="52" r="11"/><circle cx="330" cy="116" r="11"/>
+    <circle cx="394" cy="40" r="11"/><circle cx="394" cy="84" r="11"/><circle cx="394" cy="128" r="11"/>
+  </g>
+  <g fill="#ec4899"><circle cx="458" cy="62" r="11"/><circle cx="458" cy="106" r="11"/></g>
+  <text class="lab" x="470" y="66" fill="#9d1a5c" text-anchor="start">F</text>
+  <text class="lab" x="470" y="110" fill="#9d1a5c" text-anchor="start">E</text>
+  <text class="num" x="306" y="186">02</text><rect x="336" y="180" width="18" height="2.5" fill="#ec4899"/>
+  <text class="title" x="306" y="216">Model</text>
+  <text class="body" x="306" y="244">eSEN potential (OC25)</text>
+  <text class="body" x="306" y="266">Single-point + MD runs</text>
+  <text class="tag" x="306" y="302">ASE · FAIRCHEM</text>
+
+  <!-- ===== 03 compare: two curves ===== -->
+  <g>
+    <line x1="580" y1="134" x2="744" y2="134" stroke="#4a5568" stroke-width="2"/>
+    <line x1="580" y1="134" x2="580" y2="36" stroke="#4a5568" stroke-width="2"/>
+    <path d="M 584 132 C 600 132 604 130 612 112 C 620 60 628 44 636 70 C 644 100 652 104 664 96 C 676 88 684 92 700 98 C 716 102 728 100 742 100" fill="none" stroke="#2b49be" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 584 132 C 600 132 606 130 614 116 C 622 80 630 66 638 84 C 646 104 654 106 666 100 C 678 94 686 96 702 100 C 718 103 728 101 742 101" fill="none" stroke="#ec4899" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round"/>
+    <rect x="676" y="36" width="12" height="3" fill="#2b49be"/><text class="lab" x="694" y="41" fill="#1d36a8">REF</text>
+    <rect x="676" y="52" width="12" height="3" fill="#ec4899"/><text class="lab" x="694" y="57" fill="#9d1a5c">ESEN</text>
+  </g>
+  <text class="num" x="572" y="186">03</text><rect x="602" y="180" width="18" height="2.5" fill="#ec4899"/>
+  <text class="title" x="572" y="216">Compare</text>
+  <text class="body" x="572" y="244">Forces and energies</text>
+  <text class="body" x="572" y="266">RDFs and water density</text>
+  <text class="tag" x="572" y="302">MDANALYSIS</text>
+
+  <!-- ===== 04 resolve: regions ===== -->
+  <g>
+    <rect x="846" y="36" width="160" height="30" rx="5" fill="#ffffff" stroke="#2b49be" stroke-width="2"/>
+    <text class="lab" x="926" y="56" text-anchor="middle" fill="#1d36a8">WATER</text>
+    <rect x="846" y="72" width="160" height="30" rx="5" fill="#fde7f2" stroke="#ec4899" stroke-width="2"/>
+    <text class="lab" x="926" y="92" text-anchor="middle" fill="#9d1a5c">INTERFACE</text>
+    <rect x="846" y="108" width="160" height="30" rx="5" fill="#efe9fe" stroke="#a043a0" stroke-width="2"/>
+    <text class="lab" x="926" y="128" text-anchor="middle" fill="#6b2d6b">SOLID</text>
+  </g>
+  <text class="num" x="838" y="186">04</text><rect x="868" y="180" width="18" height="2.5" fill="#ec4899"/>
+  <text class="title" x="838" y="216">Resolve</text>
+  <text class="body" x="838" y="244">Error by element</text>
+  <text class="body" x="838" y="266">and by region</text>
+  <text class="tag" x="838" y="302">WHERE TO TRUST IT</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplYTc3NjVmZS03MjYwLTQxYzgtOWZlNi0yYWJiZTk3MjkzMzgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNfKFBSvAh+3oreaLPNaElwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkMjg3YzJmYS03NGVmLTQ0MzgtYTEzMy0zMTQ5ODEzNTA0ZjZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoCd6Tim9Y0GAMZ/IEN9QnDwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggFmp5iaSWirHjLaAgZ9TUTEpbVJIsTY+PdXl8dugdxNakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFUfr+orNqA74hT9PzORVMIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIG7KGqDNuuN6PTtMp6n+cVO3GZNeyMfcUdudSyqurTOiZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSIQZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmVhNzc2NWZlLTcyNjAtNDFjOC05ZmU2LTJhYmJlOTcyOTMzOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk0MTg2M2EzLTc4MmMtNDVkMy1hNWRkLTZjOWQ3MDc0ZWEwNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAWanmJpJaKseMtoCBn1NRMSltUkixNj491eXx26B3E1qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggDRFwXpXNzK7vtBMZ7KI4AhniqbltfebBjDvuMxQZR8uiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg1F5Wn4NmUqX7Knj62v23h8x+yWiA/T43PQlR8iWX4P50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJqfqzdXFdwSuVkagnLB37Cc7XNZ7SUIpH/KfdgBfdKJTMnBvMKWJrcGSXYPUhuCfIPxqwt7jnisV9993vX0jew=</c2pa:manifest></metadata></svg>

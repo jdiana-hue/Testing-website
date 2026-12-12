@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Senior Design | Jennifer</title>
+  <title>DNA | Jennifer</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,46 +29,92 @@
         
         <a href="projects.html" class="active">Projects</a>
         <a href="contact.html">Contact</a>
-        <a href="files/jennifer-resume.pdf" target="_blank" rel="noopener" class="nav-resume">Resume ↗</a>
+        <a href="files/J_GonzalesPasion_Resume_Sept2026.pdf" target="_blank" rel="noopener" class="nav-resume">Resume ↗</a>
       </div>
     </nav>
   </header>
-
   <main class="container project-page">
 
     <a href="projects.html" class="back-link">← Back to projects</a>
 
-    <!-- project header -->
     <header class="project-header">
-      <span class="pill pill-mint">Class project</span>
-      <h1>Redesigning a DNA Nanostructure for Tumor Drug Delivery</h1>
+      <span class="project-kicker kicker-class">Course project</span>
+      <h1>DNA Nanostructure for Tumor Drug Delivery</h1>
+      <dl class="project-facts">
+        <div><dt>Where</dt><dd>Carnegie Mellon</dd></div>
+        <div><dt>When</dt><dd>2026</dd></div>
+        <div><dt>Role</dt><dd>Structure modeling &amp; simulation</dd></div>
+        <div><dt>Status</dt><dd>Complete</dd></div>
+      </dl>
     </header>
 
-    <!-- main figure -->
-    <figure class="project-figure">
-      <div class="figure-placeholder">[Main figure]</div>
-      <figcaption>[Caption: what this figure shows.]</figcaption>
+      <figure class="project-figure">
+      <div class="compare-grid">
+        <div class="compare-item">
+          <img src="images/dna-old.gif" alt="Animation of the original tetrahedral DNA nanostructure in oxDNA">
+          <span class="compare-label">Original · triangular base</span>
+        </div>
+        <div class="compare-item">
+          <img src="images/dna-new.gif" alt="Animation of the redesigned square-base DNA nanostructure with biosensor in oxDNA">
+          <span class="compare-label">Redesign · square base + biosensor</span>
+        </div>
+      </div>
+      <figcaption>oxDNA simulations of the original design (left) and our redesign (right).</figcaption>
     </figure>
 
-    <!-- description -->
     <article class="project-content">
-      <p><strong>Introduction.</strong> Chemotherapy damages healthy tissue because the drug travels everywhere the bloodstream goes. One answer encases the drug in a DNA nanostructure carrying an aptamer, a short DNA sequence that recognizes a protein found on tumor tissue, so that the carrier binds to the tumor and releases its cargo there. A published tetrahedral design does this using a MUC1 aptamer for targeting and nanoparticle engines that generate oxygen to propel the structure through tissue. I'm modifying that design so it carries more drug per structure and reports on its own operation: a bigger frame for more cargo, a fourth nanoparticle engine, and a biosensor that confirms the engines are making oxygen.</p>
 
-      <p><strong>Methods.</strong> I began by reverse-engineering the published structure, rebuilding it in scadnano and oxView so that it could be simulated in oxDNA. That gives me a validated baseline to measure every modification against, instead of judging a new design on its own. The current version changes the base of the frame from a triangle to a square, which creates the fourth vertex the additional engine needs.</p>
+        <section class="project-section">
+        <h2 class="section-label"><span class="num">01</span>Introduction</h2>
+        <p>Chemotherapy harms healthy tissue because the drug travels wherever the bloodstream goes. Targeted carriers address this problem by delivering the drug only to the tumor. One promising carrier is a DNA nanostructure: a small frame folded from DNA that encases the drug and carries an aptamer, a short DNA sequence that binds to a protein on tumor cells.</p>
+        <p>A published tetrahedral design uses this approach. Its MUC1 aptamer targets the tumor, and three nanoparticle engines generate oxygen to propel it through tissue. However, the design holds a limited amount of drug and offers no way to confirm that its engines are working. Our team redesigned it to solve both problems: a larger frame for more cargo, a fourth engine to move the extra weight, and a biosensor that confirms the engines are producing oxygen.</p>
+      </section>
 
-      <p><strong>Results, in progress.</strong> The modified structure will be assessed on whether it holds its shape. Hydrogen bond occupancy, root-mean-square fluctuation, and centroid configuration together show whether the enlarged square frame stays as stable as the triangular original. A separate calculation will confirm that four engines generate enough propulsion to move the heavier structure, since extra cargo is no use if the carrier can't reach the tumor.</p>
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">02</span>Methods</h2>
+        <p>Teammates sketched the initial designs and designed the DNA sequences in NUPACK. I rebuilt the published structure in scadnano and simulated it in oxDNA, which gave us a validated baseline to measure every change against. I then built our modified structure in scadnano, changing the frame's base from a triangle to a square to create the fourth vertex the added engine needs.</p>
+      </section>
 
-      <p><strong>Discussion.</strong> Every improvement here is also a risk to something that already works, which is why I rebuilt the baseline first, since a bigger frame may be less rigid and more cargo is more weight to push. So each change gets measured against the validated original rather than judged on its own, which is the same compare-to-a-reference approach I use in benchmarking and on the plant floor.</p>
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">03</span>Results</h2>
+        <p>The modified square-frame structure maintained its stability. Its hydrogen-bond occupancy, root-mean-square fluctuation (RMSF), and melting temperature showed that the larger frame held its shape, so the added capacity for cargo and a fourth engine did not come at the cost of structural integrity.</p>
+      </section>
+
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">04</span>Discussion</h2>
+        <p>Each improvement risked something that already worked: a larger frame could have been less rigid. Measuring every change against the validated original caught that risk early, the same compare-to-a-reference approach I use in model benchmarking and equipment validation.</p>
+        <p>The next step would be to synthesize the structure and test it in the lab, confirming the simulated stability experimentally and measuring how well the carrier loads and delivers its drug.</p>
+      </section>
+
+      <section class="contrib-card">
+        <h2>My contributions</h2>
+        <ul>
+          <li>Rebuilt the original published structure in scadnano</li>
+          <li>Built our modified square-frame structure in scadnano</li>
+          <li>Ran and analyzed the oxDNA simulations, including hydrogen-bond occupancy and RMSF</li>
+        </ul>
+        <p style="font-size: 15px; color: var(--muted);">Teammates led the initial design sketches and sequence design in NUPACK.</p>
+      </section>
+
     </article>
 
-    <a href="projects.html" class="back-link">← Back to projects</a>
+    <div class="project-end">
+      <ul class="tag-list">
+        <li>scadnano</li>
+        <li>oxDNA</li>
+        <li>oxView</li>
+        <li>NUPACK</li>
+        <li>DNA origami</li>
+      </ul>
+      <a href="benchmarkingmlip.html" class="read-more">Next project →</a>
+    </div>
 
   </main>
 
   <!-- footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© <span id="year"></span> Jennifer</span>
+      <span>© <span id="year"></span> Jennifer Gonzales-Pasion</span>
       <span>Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</span>
     </div>
   </footer>

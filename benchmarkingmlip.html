@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Senior Design | Jennifer</title>
+  <title>MLIP Semiconductors | Jennifer</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,46 +29,86 @@
         
         <a href="projects.html" class="active">Projects</a>
         <a href="contact.html">Contact</a>
-        <a href="files/jennifer-resume.pdf" target="_blank" rel="noopener" class="nav-resume">Resume ↗</a>
+        <a href="files/J_GonzalesPasion_Resume_Sept2026.pdf" target="_blank" rel="noopener" class="nav-resume">Resume ↗</a>
       </div>
     </nav>
   </header>
 
-  <main class="container project-page">
+    <main class="container project-page">
 
     <a href="projects.html" class="back-link">← Back to projects</a>
 
-    <!-- project header -->
     <header class="project-header">
-      <span class="pill pill-mint">Class project</span>
-      <h1>Benchmarking a Universal Machine-Learning Potential for Semiconductor-Water Interfaces</h1>
+      <span class="project-kicker">Research</span>
+      <h1>Benchmarking a universal ML potential for Semiconductor–Water interfaces</h1>
+      <dl class="project-facts">
+        <div><dt>Where</dt><dd>Mechanical &amp; AI Lab</dd></div>
+        <div><dt>When</dt><dd>2025&ndash;2026</dd></div>
+        <div><dt>Role</dt><dd>Graduate researcher</dd></div>
+        <div><dt>Status</dt><dd>Paper in progress</dd></div>
+      </dl>
     </header>
 
-    <!-- main figure -->
-    <figure class="project-figure">
-      <div class="figure-placeholder">[Main figure]</div>
-      <figcaption>[Caption: what this figure shows.]</figcaption>
+        <figure class="project-figure">
+      <img src="images/mlip-method.svg" alt="Benchmarking workflow: ab initio reference trajectories of 22 solid–water interfaces, the eSEN model, comparison of forces, energies and water structure, and errors resolved by element and region">
+      <figcaption>Benchmarking workflow. Results figures will be added once the paper is published.</figcaption>
     </figure>
 
-    <!-- description -->
     <article class="project-content">
-      <p><strong>Introduction.</strong> Semiconductor-water interfaces sit at the center of photoelectrochemical energy conversion, where sunlight is used to split water into fuel, and understanding them means simulating how water arranges itself against a solid surface. Ab initio molecular dynamics does this accurately but costs so much that simulations stay small and short. Machine-learning interatomic potentials trained on large interface datasets promise the same accuracy for a fraction of that cost, but nobody had tested systematically whether that promise holds across different solid chemistries. I benchmarked the energy-conserving eSEN model, trained on the Open Catalyst 2025 dataset, against ab initio trajectories of 22 solid-water interfaces, to work out where the model can be trusted and where it can't.</p>
 
-      <p><strong>Methods.</strong> The reference trajectories were PBE-D3 ab initio molecular dynamics runs drawn from the ElectroFace dataset. Using ASE, I ran single-point calculations on those frames to compare forces and relative energies frame by frame, which isolates model error from differences in sampling. Using MDAnalysis, I computed radial distribution functions and bulk water density, testing whether the model reproduces water structure and not only pointwise numbers. I resolved every error by element and by region, separating water, solid, and the boundary between them, because a dataset-wide average can hide a large error on a single species.</p>
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">01</span>Introduction</h2>
+        <p>Semiconductor–water interfaces are central to photoelectrochemical energy conversion, which uses sunlight to split water into fuel. Understanding them means simulating how water arranges itself against a solid surface. Ab initio molecular dynamics does this accurately, but its cost keeps simulations small and short.</p>
+        <p>Machine-learning interatomic potentials trained on large interface datasets promise the same accuracy at a fraction of the cost. However, no one had systematically tested whether that promise holds across different solid chemistries. I benchmarked the energy-conserving eSEN model, trained on the Open Catalyst 2025 dataset, against ab initio trajectories of 22 solid–water interfaces to find where the model can be trusted and where it cannot.</p>
+      </section>
 
-      <p><strong>Results.</strong> Force errors in the water were nearly identical across all 22 systems, while the large errors were confined to beryllium, gallium, and cobalt cations in the solid. In eSEN molecular dynamics, water was less structured than in the reference in every system, consistent with the RPBE-D3 data the model was trained on, and adsorbed-layer coverage agreed to within 5% for 16 of the 22 interfaces. Cobalt oxide showed the largest deviation.</p>
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">02</span>Methods</h2>
+        <p>The reference trajectories were PBE-D3 ab initio molecular dynamics runs from the ElectroFace dataset. Using ASE, I ran single-point calculations on those frames to compare forces and relative energies frame by frame, which isolates model error from differences in sampling.</p>
+        <p>Using MDAnalysis, I computed radial distribution functions and bulk water density to test whether the model reproduces water structure, not only pointwise values. I resolved every error by element and by region (water, solid, and the boundary between them), because a dataset-wide average can hide a large error on a single species.</p>
+      </section>
 
-      <p><strong>Discussion.</strong> The result is a map of where this model can replace ab initio simulation and where it can't, which is a lot more useful than a single accuracy number. The method travels, too: any group can resolve error by element and region to check a foundation model on their own system. My advisor set the direction, and the analysis and all the reported results are mine.</p>
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">03</span>Results</h2>
+        <p>Force errors in the water were nearly identical across all 22 systems. The large errors were confined to beryllium, gallium, and cobalt cations in the solid, and cobalt oxide showed the largest deviation overall.</p>
+        <p>In eSEN molecular dynamics, water was less structured than in the reference in every system, consistent with the model's RPBE-D3 training data rather than the PBE-D3 reference. Adsorbed-layer coverage agreed within 5% for 16 of the 22 interfaces.</p>
+      </section>
+
+      <section class="project-section">
+        <h2 class="section-label"><span class="num">04</span>Discussion</h2>
+        <p>The result is a map of where this model can replace ab initio simulation and where it cannot, which is more useful than a single accuracy number. The method also transfers: any group can resolve error by element and region to check a foundation model on its own system before relying on it.</p>
+      </section>
+
+      <section class="contrib-card">
+        <h2>My contributions</h2>
+        <ul>
+          <li>Ran single-point calculations in ASE to compare forces and energies against the ab initio reference</li>
+          <li>Computed radial distribution functions and water density with MDAnalysis</li>
+          <li>Developed the element- and region-resolved error analysis</li>
+          <li>Produced all reported results</li>
+        </ul>
+        <p style="font-size: 15px; color: var(--muted);">My advisor set the research direction.</p>
+      </section>
+
     </article>
 
-    <a href="projects.html" class="back-link">← Back to projects</a>
+    <div class="project-end">
+      <ul class="tag-list">
+        <li>ML potentials</li>
+        <li>ASE</li>
+        <li>MDAnalysis</li>
+        <li>FairChem</li>
+        <li>AIMD</li>
+      </ul>
+      <a href="hillsmetal.html" class="read-more">Next project →</a>
+    </div>
 
   </main>
 
   <!-- footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© <span id="year"></span> Jennifer</span>
+      <span>© <span id="year"></span> Jennifer Gonzales-Pasion</span>
       <span>Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</span>
     </div>
   </footer>

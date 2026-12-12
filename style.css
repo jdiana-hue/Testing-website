@@ -1026,3 +1026,250 @@ img{
         grid-template-columns: 1fr;
     }
 }
+
+/* ===== PROJECT DETAIL PAGES (Layout A) ===== */
+.project-page {
+    max-width: 820px;
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+.back-link {
+    display: inline-block;
+    padding: 6px 0;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--indigo);
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Header: category, title, facts strip */
+.project-header {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 24px 0 28px;
+}
+
+.project-kicker {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--indigo-dark);          /* Research */
+}
+
+.kicker-industry { color: var(--coral-dark); }
+.kicker-class    { color: var(--mint-dark); }
+
+.project-header h1 {
+    font-size: 44px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.project-facts {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 8px 0 0;
+    padding: 14px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.project-facts dt {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.project-facts dd {
+    margin: 4px 0 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Main figure */
+.project-figure {
+    margin: 0 0 40px;
+}
+
+.project-figure img,
+.project-figure video {
+    display: block;
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+}
+
+.project-figure figcaption {
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--muted);
+    text-align: center;
+}
+
+/* Write-up sections */
+.project-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-bottom: 40px;
+}
+
+.project-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.project-content p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.75;
+}
+
+/* Numbered section labels: 01 ━ INTRODUCTION */
+.project-content .section-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--indigo);
+}
+
+.section-label .num {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-label .num::after {
+    content: "";
+    width: 18px;
+    height: 2px;
+    background: var(--coral);
+}
+
+.section-note {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--muted);
+}
+
+/* "My contributions" card */
+.contrib-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 22px 24px;
+    background: white;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--coral);
+    border-radius: 0 0 16px 16px;
+}
+
+.project-content .contrib-card h2 {
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--coral-dark);
+}
+
+.contrib-card ul {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* End of page: tools + next project */
+.project-end {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.project-end .tag-list li {
+    color: var(--tag);
+}
+
+@media (max-width: 700px) {
+    .project-header h1 {
+        font-size: 32px;
+    }
+
+    .project-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-content p {
+        font-size: 17px;
+    }
+}
+
+/* Side-by-side comparison figure */
+.compare-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.compare-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 12px 16px;
+    background: var(--mint-light);           /* soft purple, matches Course project */
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.project-figure .compare-item img {
+    width: 100%;
+    border: none;
+    border-radius: 0;
+    mix-blend-mode: multiply;                 /* blends the white background into the purple */
+}
+
+.compare-label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--mint-dark);
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .compare-grid {
+        grid-template-columns: 1fr;          /* stack on phones */
+    }
+}
